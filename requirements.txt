@@ -1,0 +1,4 @@
+langchain_core==1.2.11
+langchain_google_genai==4.2.0
+protobuf==6.33.5
+python-dotenv==1.2.1
